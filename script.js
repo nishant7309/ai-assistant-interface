@@ -6,7 +6,7 @@ const prompts = {
 
 // ⚠️ PRODUCTION URL - This stays online 24/7
 // You can close the 'modal serve' terminal now.
-const API_URL = "https://nishxnt-97--generate.modal.run";
+const API_URL = "https://modalcd--generate.modal.run";
 
 const chatHistory = document.getElementById('chatHistory');
 const promptInput = document.getElementById('promptInput');
